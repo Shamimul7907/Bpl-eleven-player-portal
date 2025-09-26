@@ -1,0 +1,122 @@
+[
+ {
+  "player_image":"https://i.ibb.co.com/ZzcRkL56/l57620240924142049.webp",
+  "player_name":"Shakib Al Hasan",
+  "player_country":"Bangladesh",
+  "playing_role":"All-Rounder",
+  "rating":950,
+  "price_usd_est":50000,
+  "batting_style":"Left-hand Bat",
+  "bowling_style":"Slow Left-arm Orthodox"
+ },
+ {
+  "player_image":"https://i.ibb.co.com/NkjyfhT/Getty-Images-1471687477-1742803560-Copy.webp",
+  "player_name":"Tamim Iqbal",
+  "player_country":"Bangladesh",
+  "playing_role":"Batter (Opener)",
+  "rating":880,
+  "price_usd_est":50000,
+  "batting_style":"Left-hand Bat",
+  "bowling_style":"Right-arm Off-break"
+ },
+ {
+  "player_image":"https://i.ibb.co.com/LdyfS43B/Sunil-Narine.jpg",
+  "player_name":"Sunil Narine",
+  "player_country":"West Indies",
+  "playing_role":"All-Rounder",
+  "rating":910,
+  "price_usd_est":80000,
+  "batting_style":"Left-hand Bat",
+  "bowling_style":"Right-arm Off-break"
+ },
+ {
+  "player_image":"https://i.ibb.co.com/Kzmg2f5h/images.jpg",
+  "player_name":"Mustafizur Rahman",
+  "player_country":"Bangladesh",
+  "playing_role":"Bowler (Pace)",
+  "rating":905,
+  "price_usd_est":50000,
+  "batting_style":"Left-hand Bat",
+  "bowling_style":"Left-arm Fast-Medium"
+ },
+ {
+  "player_image":"https://i.ibb.co.com/RGPYFb8w/333701-Copy.jpg",
+  "player_name":"Mohammad Rizwan",
+  "player_country":"Pakistan",
+  "playing_role":"Wicketkeeper Batter",
+  "rating":920,
+  "price_usd_est":80000,
+  "batting_style":"Right-hand Bat",
+  "bowling_style":"None"
+ },
+ {
+  "player_image":"https://i.ibb.co.com/wN5gTBp7/observerbd-com-1669989091.jpg",
+  "player_name":"Litton Das",
+  "player_country":"Bangladesh",
+  "playing_role":"Wicketkeeper Batter",
+  "rating":875,
+  "price_usd_est":50000,
+  "batting_style":"Right-hand Bat",
+  "bowling_style":"None"
+ },
+ {
+  "player_image":"https://i.ibb.co.com/21s4XPcJ/1644996585-russell.jpg",
+  "player_name":"Andre Russell",
+  "player_country":"West Indies",
+  "playing_role":"All-Rounder (Pinch Hitter)",
+  "rating":930,
+  "price_usd_est":80000,
+  "batting_style":"Right-hand Bat",
+  "bowling_style":"Right-arm Fast"
+ },
+ {
+  "player_image":"https://i.ibb.co.com/QFCyQHVj/images.jpg",
+  "player_name":"Taskin Ahmed",
+  "player_country":"Bangladesh",
+  "playing_role":"Bowler (Pace)",
+  "rating":860,
+  "price_usd_est":50000,
+  "batting_style":"Right-hand Bat",
+  "bowling_style":"Right-arm Fast"
+ },
+ {
+  "player_image":"https://i.ibb.co.com/JRLnxJDn/images-1.jpg",
+  "player_name":"Mehidy Hasan Miraz",
+  "player_country":"Bangladesh",
+  "playing_role":"All-Rounder",
+  "rating":855,
+  "price_usd_est":50000,
+  "batting_style":"Right-hand Bat",
+  "bowling_style":"Right-arm Off-break"
+ },
+ {
+  "player_image":"https://i.ibb.co.com/v69ktYcj/wanindu-hasaranga.jpg",
+  "player_name":"Wanindu Hasaranga",
+  "player_country":"Sri Lanka",
+  "playing_role":"Bowling All-Rounder",
+  "rating":915,
+  "price_usd_est":80000,
+  "batting_style":"Right-hand Bat",
+  "bowling_style":"Right-arm Leg-break"
+ },
+ {
+  "player_image":"https://i.ibb.co.com/s9kFTMVy/366560-3.webp",
+  "player_name":"Najmul Hossain Shanto",
+  "player_country":"Bangladesh",
+  "playing_role":"Batter",
+  "rating":840,
+  "price_usd_est":50000,
+  "batting_style":"Left-hand Bat",
+  "bowling_style":"Right-arm Off-break"
+ },
+ {
+  "player_image":"https://i.ibb.co.com/v6KrF3Dg/skysports-dawid-malan-odi-cricket-6285771.jpg",
+  "player_name":"Dawid Malan",
+  "player_country":"England",
+  "playing_role":"Batter",
+  "rating":830,
+  "price_usd_est":60000,
+  "batting_style":"Left-hand Bat",
+  "bowling_style":"Right-arm Leg-break"
+ }
+]
